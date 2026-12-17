@@ -1,0 +1,67 @@
+{
+  "neighborhoods": [
+    {
+      "name": "Old Town",
+      "x": 0,
+      "y": 0,
+      "aqi": 88,
+      "source": "traffic"
+    },
+    {
+      "name": "Riverside",
+      "x": 1,
+      "y": 0,
+      "aqi": 54,
+      "source": "river breeze"
+    },
+    {
+      "name": "Industrial Park",
+      "x": 2,
+      "y": 0,
+      "aqi": 161,
+      "source": "industry"
+    },
+    {
+      "name": "University",
+      "x": 0,
+      "y": 1,
+      "aqi": 67,
+      "source": "traffic"
+    },
+    {
+      "name": "Market",
+      "x": 1,
+      "y": 1,
+      "aqi": 112,
+      "source": "delivery trucks"
+    },
+    {
+      "name": "Botanical",
+      "x": 2,
+      "y": 1,
+      "aqi": 39,
+      "source": "green cover"
+    },
+    {
+      "name": "Airport Rd",
+      "x": 0,
+      "y": 2,
+      "aqi": 143,
+      "source": "aviation + traffic"
+    },
+    {
+      "name": "Suburb North",
+      "x": 1,
+      "y": 2,
+      "aqi": 48,
+      "source": "residential"
+    },
+    {
+      "name": "Portside",
+      "x": 2,
+      "y": 2,
+      "aqi": 128,
+      "source": "port dust"
+    }
+  ]
+}
