@@ -1,0 +1,6 @@
+*.py linguist-language=Python
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.md text
+*.gif binary
+*.png binary
